@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: billi-eylish
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: SESSION
+        sync: false
+      - key: MONGO_URL
+        sync: false
+      - key: LOGGER_ID
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: COOKIES
+        sync: false
+      - key: SESSION_START_DELAY
+        value: "90"
+      - key: VIDEO_PLAY
+        value: "False"
